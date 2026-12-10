@@ -3,7 +3,7 @@
  "package": "jwskate",
  "version": "1.0.0",
  "title": "مكتبة jwskate للغة APL",
- "description": "مكتبة jwskate للغة APL. كلمات عربية للغة APL تلف حزمة jwskate.",
+ "description": "تشفير JOSE ورموز JWT بأسماء عربية: التوقيعات والمفاتيح وتحويلها.",
  "entry": "jwskate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
